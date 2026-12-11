@@ -106,6 +106,12 @@ const executionNodes: NodeTypeOption[] = [
     icon: '/logos/discord.svg',
   },
   {
+    type: NodeType.DISCORD_EXECUTION,  // aka DISCORD
+    label: "Discord",
+    description: "Post a message on a Discord server",
+    icon: '/logos/discord.svg',
+  },
+  {
     type: NodeType.SLACK_EXECUTION,  // aka SLACK
     label: "Slack",
     description: "Post a message on a Slack server",
